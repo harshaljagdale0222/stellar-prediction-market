@@ -26,7 +26,7 @@ pub fn execute_resolve(
     }
 
     // 2. State verification: cannot double-resolve
-    if current_state != MarketState.Active {
+    if current_state != MarketState::Active {
         return Err(Error::AlreadyResolved);
     }
 
